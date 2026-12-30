@@ -147,6 +147,7 @@ export function gera(p,ideo,v,n=8){
 const V='#c8242b',Z='#1d3f94',W_='#ffffff',Y_='#f2c12e',G='#1f7a4a',K='#1a1a1a',lh=(...c)=>({t:'lh',c}),lv=(...c)=>({t:'lv',c}),fd=c=>({t:'fundo',c}),rt=(c,x,y,w,h)=>({t:'ret',c,x,y,w,h}),dc=(c,x,y,s)=>({t:'disco',c,x,y,s}),br=(c,e)=>({t:'borda',c,e}),un=(x,y,w,h)=>({t:'uniao',x,y,w,h}),es=(c,d,x,y,s)=>({t:'esc',c,d,x,y,s}),es2=(c,i,x,y,s,e)=>({t:'estr',c,i,x,y,s,e}),cz=(c,e,x)=>({t:'cruz',c,e,x});
 const nord=(a,b)=>[fd(a),cz(b,.2,.36)];
 export const HIST={
+ITA:[1.5,lv('#1f7a4a',W_,V),es(V,Z,.5,.5,.4),rt(W_,.485,.34,.03,.28),rt(W_,.42,.44,.16,.05)],DEU:[1.5,lh(K,W_,V)],PBO:[1.5,fd(V),es(G,Y_,.36,.5,.34),es('#7ab6e0',Y_,.5,.5,.34),es(Y_,Y_,.64,.5,.34),sim('laurels',Y_,.5,.56,.8)],TUR:[1.5,fd(V),sim('moon',W_,.4,.5,.56),sim('estrela5',W_,.6,.5,.2)],
 BRA:[1.45,fd('#1f8a3f'),{t:'los',c:Y_,x:.5,y:.5,w:.98,h:.98},sim('laurels','#2f7a35',.5,.56,.72),es('#1f8a3f',Y_,.5,.53,.46),{t:'anel',c:Z,x:.5,y:.51,s:.3,e:.05},es2(W_,19,.5,.51,.3,.013),sim('wireframe-globe',Y_,.5,.51,.24),rt(V,.492,.42,.016,.19),rt(V,.46,.5,.08,.02),sim('crown',Y_,.5,.21,.2)],
 ARG:[1.5,lh('#7ab6e0',W_,'#7ab6e0'),sim('sol-raiado','#d99a26',.5,.5,.3)],URU:[1.5,lh(W_,'#7ab6e0',W_,'#7ab6e0',W_,'#7ab6e0',W_,'#7ab6e0',W_),rt(W_,0,0,.34,.555),sim('sol-raiado','#d99a26',.17,.27,.44)],
 CHL:[1.5,lh(W_,'#d3232e'),rt(Z,0,0,.333,.5),sim('estrela5',W_,.166,.25,.32)],BOL:[1.5,lh(Y_,V,G),sim('laurels',G,.5,.5,.32),sim('estrela5',Y_,.5,.5,.12)],PER:[1.5,lv(V,W_,V),sim('laurels',G,.5,.53,.44),es('#8fc7e0',Y_,.5,.52,.26),sim('sun','#d99a26',.5,.27,.16)],

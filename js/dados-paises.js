@@ -260,6 +260,10 @@ FIL:"Filipinas;das Filipinas;República das Filipinas;R;0;#6a9ac9;mal;;sun;#1d3f
 SAF:"África do Sul;da África do Sul;União da África do Sul;R;2;#c9a05a;ale;;big-diamond-ring;#1f7a4a,#f2c12e,#1d3f94;pal;6;25;",
 AUS:"Austrália;da Austrália;Comunidade da Austrália;M;2;#c9906a;ing;;kangaroo;#1d2f6f,#ffffff,#c8242b;cantao;7;70;",
 ANG:"Angola;de Angola;República de Angola;S;0;#b0605a;lus;;gears;#c8242b,#1a1a1a,#f2c12e;h2;4;8;",
+ITA:"Itália;da Itália;Reino da Itália;M;4;#5f9a6a;ita;Vítor Emanuel II;estrela5;#1f7a4a,#ffffff,#c8242b;v3;6;30;",
+DEU:"Alemanha;da Alemanha;Império Alemão;M;3;#7a7a80;ale;Guilherme I;eagle-emblem;#1a1a1a,#ffffff,#c8242b;h3;8;85;",
+PBO:"Confederação Peru-Boliviana;da Confederação Peru-Boliviana;Confederação Peru-Boliviana;R;2;#d0806a;esp;Andrés de Santa Cruz;condor-emblem;#c8242b,#f2c12e,#1f7a3a;liso;3;12;",
+TUR:"Turquia;da Turquia;República da Turquia;R;1;#b85a55;tur;Mustafa Kemal;moon;#c8242b,#ffffff,#1f7a4a;liso;5;15;",
 MOZ:"Moçambique;de Moçambique;República de Moçambique;S;0;#6a9a7a;lus;;open-book;#1f7a4a,#1a1a1a,#f2c12e;h3;4;8;"
 };
 export function lePais(tag, f){

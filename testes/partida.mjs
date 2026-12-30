@@ -1,0 +1,15 @@
+// Partida automática inteira. Uso: node testes/partida.mjs [país] [semente] [ano final]
+import fs from 'fs';import * as X from '../js/motor.js';import * as E from '../js/eventos.js';import '../js/ia.js';import * as G from '../js/diplomacia.js';
+const[tag='BRA',sem='7',fim='1900']=process.argv.slice(2);
+X.usa(JSON.parse(fs.readFileSync(new URL('../dados/mapa.json',import.meta.url))));E.conferir();E.inicio(tag,{semente:+sem});
+const log=[];let ult=null,mx=0;const t0=Date.now();const vistos={};let guerras=0,bnd=0;
+const resolve=()=>{let n=0;while(X.S.fila.length&&n++<40){const f=X.S.fila.shift();vistos[f.k]=(vistos[f.k]||0)+1;if(f.k==='ev'||f.k==='com'){const e=f.k==='ev'?E.EV[f.id]:E.eventoComum(f.i);let o=e.op.findIndex(o=>!o.ok||o.ok(X.P(X.S.j)));E.escolhe(f,o);log.push(X.dataCurta()+' ['+X.S.j+'] '+e.tit+' → '+e.op[o].n)}else if(f.k==='revolucao')X.mudaRegime(X.P(X.S.j),f.i);else if(f.k==='levante')E.rebeldes(f.x,X.S.j);else if(f.k==='paz?'){const g=X.S.gu.find(g=>g.id===f.g);if(g)G.paz(g,f.de,f.dem)}else if(f.k==='chamado'){const g=X.S.gu.find(g=>g.id===f.g);if(g)G.entra(g,f.l,X.S.j)}else if(f.k==='fim'){console.log('jogador',X.S.j,'acabou em',X.data());return false}}return true};
+let n0=null;while(X.ano()<+fim){const a=Date.now();X.passo();mx=Math.max(mx,Date.now()-a);const nv=X.S.news;let i=0;while(i<nv.length&&nv[i]!==n0){const q=nv[i++];if(q.k==='guerra')guerras++;if(q.k==='bandeira')bnd++;if(q.n>=3)log.push(X.dataCurta(q.t)+' '+q.x)}n0=nv[0];if(!resolve())break}
+const s=X.S;console.log(log.slice(process.env.TUDO?0:-60).join('\n'));
+const tot=Object.values(s.ps).reduce((a,p)=>a+(p.vivo?p._pop:0),0);console.log('\n'+X.data(),'pop',X.gente(tot),'países',Object.values(s.ps).filter(p=>p.vivo).length,'exércitos',s.ex.length,'guerras agora',s.gu.length,'declarações',guerras,'trocas de bandeira',bnd,'fila',JSON.stringify(vistos));
+console.log('preços',Object.entries(s.preco).map(([k,v])=>k.slice(0,4)+' '+v.toFixed(1)).join(' '));
+const id={};for(const p of Object.values(s.ps))if(p.vivo)id[p.ideo]=(id[p.ideo]||0)+1;console.log('regimes',id);
+for(const{t,v}of X.ranking().slice(0,12).concat([{t:s.j,v:0}])){const p=s.ps[t];console.log(t.padEnd(4),v,X.titulo(p),'|',p._pv.length,'prov pop',X.gente(p._pop),'pib',X.din(p.pib),'saldo',X.din(p.saldo||0),'cx',X.din(p.din),'dív',X.din(p.div),'est',p.est|0,'vida',p.vida|0,'alf',p.alf|0,'agi',p.agi|0,'tens',p.tens|0,'tec',p.tecs.length,'fab',p._fab|0,'ex',p._hom|0,'/',X.forcaMax(p)|0,'frota',p.frota,'ap',Object.entries(p.apoio).map(([k,v])=>k+Math.round(v)).join(' '),'leis',Object.values(p.leis).join(''))}
+console.log('ms/passo',((Date.now()-t0)/s.t).toFixed(2),'pior',mx,'save KB',(X.salva().length/1024)|0);
+let ruim=0;const ve=(o,c)=>{for(const k in o){const v=o[k];if(typeof v==='number'&&!Number.isFinite(v)){if(ruim++<8)console.log('NaN em',c+'.'+k)}else if(v&&typeof v==='object'&&k[0]!=='_')ve(v,c+'.'+k)}};ve(s,'S');
+const c=X.salva();const r=X.carrega(c);if(!r)ruim++;for(let i=0;i<6;i++)X.passo();process.exit(ruim?1:0);
