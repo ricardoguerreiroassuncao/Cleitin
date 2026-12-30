@@ -1,0 +1,981 @@
+# iso(s) dono-padrao
+# Nome;lat;lon;pop(mil);bens;terreno;[dono]   terreno: p planicie, h colina, m montanha, f floresta, j selva, d deserto, e estepe, t tundra, a pantano
+#BRA BRA
+Rio de Janeiro;-22.6;-43.2;640;cafe,acucar;h
+São Paulo;-23.0;-47.6;300;cafe,acucar;h
+Minas Gerais;-19.6;-44.2;740;ouro,gado;h
+Espírito Santo;-20.0;-40.7;60;madeira,acucar;f
+Bahia;-12.6;-40.6;560;acucar,algodao;h
+Sergipe;-10.7;-37.3;110;acucar;p
+Alagoas;-9.6;-36.5;150;acucar,algodao;p
+Pernambuco;-8.3;-36.6;480;acucar,algodao;p
+Paraíba;-7.2;-36.2;150;algodao;h
+Rio Grande do Norte;-5.8;-36.5;80;gado,algodao;p
+Ceará;-5.1;-39.4;240;gado,algodao;e
+Piauí;-7.3;-42.7;90;gado;e
+Maranhão;-4.6;-45.1;210;algodao,grao;f
+Grão-Pará;-3.6;-51.5;160;borracha,especiarias;j
+Rio Negro;-3.4;-63.0;50;borracha,madeira;j
+Acre;-9.2;-70.3;12;borracha;j;BOL
+Guaporé;-11.0;-62.8;15;borracha;j
+Mato Grosso;-13.2;-56.0;40;ouro,gado;f
+Baixo Paraguai;-20.4;-54.7;25;gado;a
+Goiás;-16.0;-49.6;70;gado,ouro;e
+Porto Real;-10.2;-48.3;30;gado;e
+Curitiba;-24.8;-51.5;60;madeira,gado;f
+Santa Catarina;-27.2;-50.4;70;grao,madeira;f
+São Pedro do Rio Grande;-29.8;-53.2;150;gado,grao;p
+#URY BRA
+Montevidéu;-34.1;-56.1;45;gado,grao;p
+Campanha Oriental;-32.0;-55.7;30;gado;p
+#ARG ARG
+Buenos Aires;-36.0;-59.5;170;gado,grao;p
+Entre Ríos;-32.0;-59.2;35;gado;p
+Corrientes;-28.6;-57.8;40;gado,cha;a
+Santa Fé;-30.7;-60.9;20;gado,grao;p
+Córdoba;-31.8;-63.8;80;gado,grao;h
+Cuyo;-33.6;-68.0;90;grao,gado;m
+La Rioja;-29.0;-67.0;50;gado,ouro;m
+Tucumán;-27.2;-64.6;110;acucar,gado;h
+Salta;-24.4;-65.2;70;gado,madeira;m
+Gran Chaco;-25.8;-60.4;40;algodao,madeira;f;UNC
+Terra Ranquel;-37.1;-65.4;20;gado;p;RAN
+Neuquén;-38.6;-70.1;18;gado;m;MAP
+Rio Negro do Sul;-40.4;-67.2;10;gado;e;TEH
+Chubut;-43.8;-68.5;8;gado,petroleo;e;TEH
+Santa Cruz do Sul;-48.8;-69.9;6;gado,carvao;t;TEH
+Terra do Fogo;-54.3;-67.7;4;peles;t;UNC
+#CHL CHL
+Coquimbo;-29.8;-70.9;60;ferro,ouro;m
+Atacama;-27.4;-69.9;25;ouro,salitre;d
+Santiago;-33.6;-70.7;420;grao,gado;p
+Concepción;-36.9;-72.3;280;grao,carvao;p
+Araucanía;-38.8;-72.3;120;gado,madeira;f;MAP
+Chiloé;-42.0;-73.0;40;madeira,gado;f
+Magalhães;-51.0;-73.0;5;peles;t;UNC
+Cobija;-23.4;-69.1;4;salitre,ferro;d;BOL
+Tarapacá;-19.6;-69.5;18;salitre;d;PER
+#BOL BOL
+La Paz;-15.8;-68.2;380;grao,especiarias;m
+Cochabamba;-17.4;-66.1;250;grao;m
+Potosí;-20.4;-66.8;240;ouro,ferro;m
+Chuquisaca;-20.4;-64.1;150;grao,gado;h
+Santa Cruz de la Sierra;-17.6;-61.7;70;gado,acucar;f
+Moxos;-13.9;-65.2;40;borracha,gado;j
+#PER PER
+Lima;-11.8;-76.6;190;acucar,algodao;d
+La Libertad;-8.0;-78.4;150;acucar,grao;m
+Piura;-5.2;-80.4;60;algodao;d
+Cajamarca;-6.4;-78.7;150;grao,gado;m
+Junín;-11.0;-75.4;170;ouro,ferro;m
+Ayacucho;-14.0;-74.2;150;gado,ouro;m
+Cusco;-13.2;-72.2;230;grao,gado;m
+Arequipa;-16.1;-72.4;120;grao,gado;m
+Puno;-15.0;-70.0;180;gado;m
+Maynas;-4.4;-74.8;30;borracha,madeira;j
+#ECU GCO
+Quito;-0.3;-78.6;260;grao,gado;m
+Guayaquil;-1.9;-80.1;90;cafe,madeira;p
+Cuenca;-3.0;-79.1;120;grao,gado;m
+#COL GCO
+Cundinamarca;4.8;-74.2;260;grao,gado;m
+Boyacá;5.7;-73.1;290;grao,ferro;m
+Socorro;6.9;-73.2;200;algodao,grao;m
+Antioquia;7.0;-75.5;110;ouro,cafe;m
+Cartagena;8.9;-75.1;140;gado,algodao;p
+Santa Marta;10.0;-74.0;70;gado,carvao;p
+Popayán;2.5;-76.8;170;ouro,gado;m
+Chocó;5.8;-76.8;25;ouro,madeira;j
+Casanare;5.0;-71.0;25;gado,petroleo;p
+Caquetá;0.4;-72.4;30;borracha;j
+#PAN GCO
+Panamá;8.5;-80.4;100;madeira,gado;j
+#VEN GCO
+Caracas;10.0;-67.2;300;cafe,especiarias;h
+Maracaibo;10.0;-71.4;90;cafe,petroleo;p
+Barinas;8.3;-69.6;120;gado,cafe;p
+Apure;7.1;-68.6;40;gado;p
+Cumaná;9.6;-63.4;90;especiarias,gado;p
+Guayana;6.2;-63.5;30;ouro,ferro;j
+#GUY GBR
+Demerara;5.6;-58.9;100;acucar,cafe;j
+#SUR NLD
+Suriname;4.4;-55.7;60;acucar,cafe;j
+#PRY PAR
+Assunção;-25.6;-56.9;330;cha,algodao;p
+Concepción del Paraguay;-23.0;-56.8;60;cha,gado;f
+Chaco Boreal;-21.7;-60.3;20;madeira,gado;f;UNC
+#FLK ARG
+Ilhas Malvinas;-51.8;-59.2;1;gado;t
+#CUB ESP
+Havana;22.7;-82.0;430;acucar,especiarias;p
+Santiago de Cuba;20.7;-76.6;270;acucar,cafe;h
+#PRI,VIR ESP
+Porto Rico;18.2;-66.4;300;cafe,acucar;h
+#DOM HAI
+Santo Domingo;18.8;-70.3;90;gado,madeira;h
+#HTI HAI
+Porto Príncipe;18.9;-72.6;650;cafe,acucar;h
+#JAM,CYM GBR
+Jamaica;18.1;-77.3;390;acucar,cafe;h
+#BHS,TCA,BMU GBR
+Bahamas;24.5;-77.8;20;madeira;p
+#BRB,LCA,VCT,GRD,DMA,ATG,KNA,MSR,AIA,VGB GBR
+Antilhas Britânicas;13.2;-59.6;350;acucar;h
+#TTO GBR
+Trinidad;10.4;-61.3;55;acucar,petroleo;p
+#CUW,ABW,NLD NLD
+Curaçao;12.2;-69.0;18;salitre;d
+#GTM CAM
+Guatemala;15.0;-90.8;620;cafe,acucar;m
+#SLV CAM
+São Salvador;13.7;-88.9;260;cafe,grao;h
+#HND CAM
+Honduras;14.8;-86.6;150;ouro,madeira;m
+#NIC CAM
+Nicarágua;12.6;-86.1;180;cafe,gado;h
+Costa dos Mosquitos;13.6;-84.2;15;madeira;j;MSQ
+#CRI CAM
+Costa Rica;9.9;-84.2;65;cafe;m
+#BLZ GBR
+Belize;17.2;-88.6;5;madeira;j
+#MEX MEX
+Cidade do México;19.4;-99.4;1250;grao,ouro;m
+Veracruz;19.4;-96.5;240;acucar,cafe;p
+Puebla;18.9;-98.0;750;grao,algodao;m
+Oaxaca;17.0;-96.5;480;grao,especiarias;m
+Chiapas;16.8;-92.6;150;cafe,madeira;j
+Iucatã;20.2;-89.0;520;algodao,madeira;j
+Michoacán;18.5;-101.0;420;grao,ouro;m
+Jalisco;20.6;-103.8;690;gado,grao;h
+Guanajuato;20.9;-100.9;520;ouro,grao;h
+San Luis Potosí;22.6;-100.4;320;ouro,gado;h
+Zacatecas;23.2;-102.8;290;ouro;e
+Durango;24.8;-104.9;180;ouro,ferro;m
+Novo León;25.6;-99.9;95;gado;h
+Tamaulipas;24.2;-98.6;80;gado,petroleo;p
+Coahuila;27.2;-102.0;60;gado,carvao;d
+Chihuahua;28.7;-106.2;130;ouro,gado;d
+Sinaloa;25.0;-107.5;130;grao,ouro;p
+Sonora;29.6;-110.7;110;ouro,ferro;d
+Baixa Califórnia;27.8;-113.5;12;peles;d
+#USA USA
+Texas;30.4;-97.6;25;gado,algodao;p;MEX
+Comanchería;33.4;-101.3;20;gado,petroleo;e;COM
+Novo México;34.6;-106.0;45;gado;d;MEX
+Apacheria;33.9;-111.7;15;ferro,gado;d;APA
+Alta Califórnia;37.0;-119.8;110;ouro,peles;h;MEX
+Grande Bacia;39.4;-115.5;20;ouro;d;UNC
+Utah;39.3;-111.7;15;gado;d;UNC
+Cheyenne e Arapaho;40.0;-106.0;12;gado,ouro;e;CHY
+Wyoming;43.0;-107.5;8;gado,carvao;e;CHY
+Terra Pawnee;38.5;-98.4;15;grao,gado;e;UNC
+Terra Osage;35.5;-97.5;30;gado,petroleo;p;UNC
+Nebraska;41.5;-99.8;12;grao,gado;e;LAK
+Terra Lakota;44.4;-100.5;18;gado,ouro;e;LAK
+Terra Mandan;47.4;-100.5;10;grao,peles;e;LAK
+Pés-Pretos do Sul;47.0;-109.6;12;peles,gado;m;BLK
+Oregon;44.0;-120.5;40;madeira,peles;f;UNC
+Colúmbia;47.4;-120.4;40;peles,madeira;f;UNC
+Minnesota;46.2;-94.3;15;peles,ferro;f
+Iowa;42.0;-93.5;12;grao;p
+Wisconsin;44.6;-89.9;12;peles,ferro;f
+Michigan;44.2;-85.0;30;madeira,ferro;f
+Missouri;38.4;-92.5;135;grao,ferro;p
+Arkansas;34.8;-92.4;28;algodao;f
+Luisiana;31.0;-92.2;210;algodao,acucar;a
+Mississippi;32.7;-89.7;130;algodao;p
+Alabama;32.8;-86.8;300;algodao,ferro;p
+Tennessee;35.9;-86.4;670;grao,algodao;h
+Kentucky;37.5;-85.3;680;grao,carvao;h
+Ohio;40.3;-82.8;900;grao,carvao;p
+Indiana;39.9;-86.3;330;grao;p
+Illinois;40.0;-89.2;150;grao,carvao;p
+Geórgia;32.4;-83.2;500;algodao;p
+Nação Cherokee;34.6;-84.4;17;grao,ouro;h;CHK
+Flórida;28.6;-82.3;33;algodao,acucar;a
+Carolina do Sul;33.9;-80.9;570;algodao,grao;p
+Carolina do Norte;35.5;-79.3;730;algodao,madeira;p
+Virgínia;37.9;-79.2;1200;especiarias,carvao;h
+Maryland;39.0;-76.7;560;especiarias,grao;p
+Pensilvânia;40.9;-77.8;1330;carvao,ferro;h
+Nova Jersey;40.2;-74.6;320;grao;p
+Nova York;42.9;-75.5;1900;grao,madeira;h
+Nova Inglaterra;42.2;-71.9;1000;madeira,gado;h
+New Hampshire;43.9;-72.0;540;gado,madeira;f
+Maine;45.3;-69.2;390;madeira;f
+Havaí;20.8;-156.6;140;acucar;h;HAW
+América Russa;64.0;-152.5;40;peles,ouro;t;RUS
+#CAN HBC
+Alto Canadá;45.0;-79.0;220;grao,madeira;f;GBR
+Albany;51.6;-88.0;20;peles;f
+Baixo Canadá;47.0;-72.3;510;grao,madeira;f;GBR
+Ungava;55.0;-73.5;12;peles,ferro;t
+Nova Escócia;45.1;-63.2;140;carvao,madeira;f;GBR
+Nova Brunswick;46.5;-66.4;90;madeira;f;GBR
+Terra Nova;48.8;-56.2;60;gado,madeira;f;GBR
+Labrador;54.5;-62.5;6;peles,ferro;t;GBR
+Rio Vermelho;53.0;-97.5;12;peles,grao;f
+Saskatchewan;54.0;-106.0;15;peles,grao;e
+Terra Blackfoot;54.5;-114.8;18;peles,petroleo;e;BLK
+Nova Caledônia;54.6;-125.0;60;peles,madeira;m
+Mackenzie;65.0;-119.0;12;peles,petroleo;t
+Terras Inuítes;66.0;-94.0;10;peles;t;UNC
+Yukon;63.5;-135.5;8;ouro,peles;t;UNC
+#GRL DNK
+Groenlândia;70.0;-42.0;9;peles;t
+#ISL,FRO DNK
+Islândia;64.9;-18.6;50;gado;t
+#GBR GBR
+Londres;51.4;-0.3;3300;tecidos,grao;p
+Devon e Cornualha;50.8;-3.8;1100;ferro,gado;h
+Ânglia Oriental;52.5;0.9;1000;grao;p
+Midlands;52.6;-1.7;2300;carvao,ferro;p
+Lancashire;53.9;-2.6;1500;carvao,ferro;h
+Yorkshire;53.9;-1.2;1450;carvao,gado;h
+Nortúmbria;54.9;-2.0;700;carvao,ferro;h
+Gales;52.3;-3.7;850;carvao,ferro;m
+Baixa Escócia;55.8;-3.9;1500;carvao,ferro;h
+Terras Altas;57.4;-4.6;700;gado,madeira;m
+Úlster;54.6;-6.7;2200;algodao,gado;h
+#IRL,IMN GBR
+Leinster;53.2;-6.9;1900;grao,gado;p
+Munster;52.2;-8.7;2100;gado,grao;h
+Connacht;53.7;-8.9;1300;gado,grao;a
+#FRA FRA
+Paris;48.7;2.4;1900;grao,tecidos;p
+Normandia;49.0;0.1;2600;gado,grao;p
+Bretanha;48.1;-2.9;2500;grao,gado;h
+Loire;47.0;-0.6;2200;grao;p
+Aquitânia;44.5;-0.3;2300;grao,madeira;p
+Languedoque;43.6;2.2;2700;grao,gado;h
+Provença;43.8;5.6;1000;especiarias,grao;h
+Lyon;45.6;4.8;2400;carvao,tecidos;h
+Borgonha;47.2;4.8;1900;grao,ferro;h
+Alsácia;48.3;7.4;950;carvao,algodao;p
+Lorena;48.7;6.0;1300;ferro,carvao;h
+Champanhe;48.8;4.3;1150;grao,gado;p
+Flandres Francesa;50.2;2.8;2100;carvao,grao;p
+Auvérnia;45.6;2.4;1900;gado,carvao;m
+Orleães;47.4;1.7;1900;grao;p
+Córsega;42.1;9.1;190;gado,madeira;m
+Saboia;45.7;6.5;530;gado;m;SAR
+Nice;43.9;7.2;110;especiarias;h;SAR
+Antilhas Francesas;14.9;-61.2;230;acucar,cafe;h
+Guiana Francesa;4.1;-53.1;20;acucar,ouro;j
+Ilha Bourbon;-21.1;55.5;90;acucar,cafe;h
+#ESP,AND,GIB ESP
+Madri;40.2;-3.6;1350;grao,gado;e
+Castela a Velha;41.9;-4.3;1650;grao,gado;e
+Galiza;42.8;-7.9;1500;gado,madeira;h
+Astúrias;43.2;-5.9;450;carvao,gado;m
+Bascongadas;42.9;-2.4;550;ferro,madeira;h
+Aragão;41.4;-0.6;750;grao;e
+Catalunha;41.8;1.6;1050;algodao,ferro;h
+Valência;39.3;-0.8;1450;especiarias,grao;p
+Andaluzia;37.6;-5.6;1450;grao,especiarias;h
+Granada;37.2;-3.2;1300;ferro,acucar;m
+Estremadura Espanhola;39.2;-6.1;560;gado;e
+Baleares;39.6;2.9;220;gado;h
+Canárias;28.3;-15.8;200;acucar;h
+#PRT POR
+Lisboa;39.1;-8.9;820;grao,gado;p
+Porto;41.3;-8.0;1100;especiarias,grao;h
+Beira;40.3;-7.7;800;gado,grao;h
+Alentejo;38.2;-7.9;300;grao,ferro;e
+Algarve;37.2;-8.2;130;especiarias;h
+Açores;38.6;-28.0;210;gado,grao;h
+Madeira;32.7;-17.0;100;acucar;h
+#BEL NLD
+Flandres;51.0;3.4;1350;algodao,grao;p
+Brabante;50.9;4.7;1300;grao,tecidos;p
+Valônia;50.3;5.2;1250;carvao,ferro;h
+#LUX NLD
+Luxemburgo;49.8;6.1;300;ferro;h
+#NLD NLD
+Holanda;52.3;4.8;1150;gado,tecidos;a
+Frísia;53.0;6.2;560;gado;a
+Gueldres;52.1;5.9;480;grao,gado;p
+Brabante Setentrional;51.5;5.1;400;gado,grao;p
+#DEU PRU
+Brandemburgo;52.5;13.4;1650;grao,madeira;p
+Magdeburgo;51.9;11.7;1450;grao,carvao;p
+Vestfália;51.9;8.2;1250;carvao,grao;p
+Renânia;51.0;6.7;2100;carvao,ferro;p
+Coblença;50.3;7.1;450;especiarias,ferro;h
+Palatinado;49.4;7.7;520;grao;h;BAV
+Meclemburgo;53.7;12.5;520;grao,gado;p;MEC
+Saxônia;51.0;13.4;1400;carvao,tecidos;h;SAX
+Turíngia;50.9;11.0;850;ferro,madeira;f;THU
+Baviera;48.5;11.8;2300;grao,gado;h;BAV
+Francônia;49.8;10.9;1300;grao,madeira;h;BAV
+Württemberg;48.6;9.5;1550;grao,madeira;h;WUR
+Baden;48.4;8.1;1180;madeira,especiarias;f;BAD
+Hesse-Cassel;51.0;9.4;620;grao,madeira;f;HEK
+Hesse-Darmstadt;49.8;8.7;720;grao;p;HES
+Nassau;50.3;8.2;360;ferro;h;NAS
+Hanôver;52.4;9.5;1550;grao,gado;p;HAN
+Oldemburgo;52.9;8.1;250;gado;a;OLD
+Brunsvique;52.2;10.6;250;grao;p;BRW
+Hamburgo;53.55;10.0;200;tecidos;p;HSA
+Bremen;53.1;8.8;60;tecidos;p;HSA
+Holstein;54.0;9.9;420;gado,grao;p;DNK
+Schleswig;54.7;9.2;330;gado;p;DNK
+#POL CPL
+Varsóvia;52.3;21.0;1500;grao,madeira;p
+Lublin;51.2;22.9;900;grao;p
+Kielce;50.8;20.7;700;ferro,grao;h
+Kalisz;51.6;19.4;900;grao,tecidos;p
+Podláquia;53.3;22.9;500;madeira,grao;f
+Posnânia;52.4;17.1;1050;grao;p;PRU
+Danzig;54.1;18.0;800;madeira,grao;p;PRU
+Masúria;53.9;20.8;600;grao,madeira;f;PRU
+Pomerânia;53.7;15.6;880;grao,gado;p;PRU
+Silésia;51.1;16.9;1900;tecidos,grao;p;PRU
+Alta Silésia;50.4;18.6;650;carvao,ferro;h;PRU
+Cracóvia;50.15;19.7;130;grao;p;KRA
+Galícia Ocidental;49.8;20.8;1400;grao,petroleo;h;AUT
+#RUS RUS
+Prússia Oriental;54.7;21.4;700;grao,madeira;p;PRU
+São Petersburgo;59.7;30.5;1150;tecidos,madeira;a
+Novgorod;58.0;32.0;1500;madeira,grao;f
+Moscou;55.6;37.5;2400;tecidos,grao;p
+Tver e Iaroslavl;57.4;38.4;2500;algodao,madeira;f
+Esmolensco;54.4;33.0;2000;grao,madeira;f
+Tula e Oriol;53.4;36.8;3300;grao,ferro;p
+Kursk e Voronej;51.4;38.0;3500;grao;p
+Tambov e Penza;53.0;43.0;2700;grao;p
+Nijni Novgorod;56.2;44.5;2100;grao,madeira;f
+Cazã;55.6;50.2;1600;grao,madeira;f
+Saratov;51.7;47.0;1700;grao,gado;e
+Astracã;47.2;46.0;300;gado,salitre;d
+Dom;48.2;41.5;700;grao,carvao;e
+Circássia;44.9;39.4;500;grao,gado;m;CIR
+Stavropol;45.1;43.6;250;grao,gado;e
+Daguestão;43.0;46.6;400;gado,petroleo;m;DAG
+Crimeia;45.2;34.3;300;grao,especiarias;p
+Perm;58.6;57.0;1400;ferro,madeira;m
+Basquíria;54.6;57.0;1200;gado,ferro;h
+Oremburgo;52.0;54.9;500;gado,grao;e
+Viatca;58.0;50.6;1400;madeira,grao;f
+Arcangel;63.5;42.5;250;madeira,peles;f
+Vologda;59.9;42.5;750;madeira;f
+Carélia;63.8;33.8;200;madeira,ferro;f
+Komi;64.8;54.5;60;peles,petroleo;f
+Tobolsk;57.2;67.5;550;peles,grao;a
+Óbi;64.0;72.0;50;peles,petroleo;a
+Tomsk;57.3;82.5;450;ouro,grao;f
+Altai;52.7;83.5;350;ouro,grao;h
+Ienissei;64.0;95.0;160;peles,carvao;f
+Tuva;51.7;94.5;50;gado;m;QNG
+Irkutsk;56.8;105.0;280;peles,ouro;f
+Transbaicália;53.0;113.0;250;ouro,gado;h
+Iacútia;65.5;128.0;160;peles,ouro;t
+Okhotsk;55.5;136.0;25;peles;f
+Magadan;62.5;153.0;12;ouro,peles;t
+Amur;53.0;128.5;25;peles,madeira;f;QNG
+Costa do Mar;45.2;134.6;20;peles,madeira;f;QNG
+Kamchatka;58.0;160.5;8;peles;t
+Terra Chukchi;66.6;171.0;10;peles;t;UNC
+Sacalina;50.5;143.0;8;peles,petroleo;f;UNC
+#UKR RUS
+Kiev;50.0;30.8;3000;grao,acucar;p
+Podólia;49.9;27.8;2800;grao;p
+Galícia Oriental;49.4;24.6;2900;grao,petroleo;h;AUT
+Carcóvia;49.7;35.2;2900;grao,gado;p
+Odessa;47.0;32.0;900;grao;e
+Ecaterinoslau;48.2;36.6;800;carvao,ferro;e
+#BLR RUS
+Minsk;53.2;28.0;1100;madeira,grao;f
+Vitebsk;54.9;29.2;1300;madeira,grao;f
+Grodno;53.2;25.0;800;grao,madeira;f
+#LTU RUS
+Lituânia;55.3;23.9;1300;grao,madeira;f
+#LVA RUS
+Livônia;56.9;25.2;1000;grao,madeira;f
+#EST RUS
+Estônia;58.7;25.6;450;grao,madeira;f
+#FIN,ALD FIN
+Helsinque;61.3;25.0;1000;madeira,grao;f
+Ostrobótnia;64.8;27.0;340;madeira;f
+Lapônia;67.5;26.5;15;peles,ferro;t
+#SWE SWE
+Estocolmo;59.6;16.0;1000;ferro,madeira;f
+Gotalândia;57.8;14.0;1050;grao,madeira;f
+Escânia;56.0;13.9;420;grao;p
+Norrland;64.0;17.0;360;madeira,ferro;f
+#NOR NOR
+Cristiânia;60.4;10.4;620;madeira,ferro;f
+Bergen;60.5;6.6;290;gado,madeira;m
+Trondheim;63.9;11.5;160;madeira;m
+Finnmark;69.0;20.5;60;peles;t
+#DNK DNK
+Jutlândia;56.1;9.2;550;gado,grao;p
+Copenhague;55.4;11.9;660;grao,tecidos;p
+#CHE,LIE SUI
+Berna;46.9;7.3;850;gado,tecidos;m
+Zurique;47.3;8.6;800;tecidos,gado;h
+Grisões;46.5;9.3;350;gado;m
+#CZE AUT
+Boêmia;49.9;14.6;3700;carvao,tecidos;h
+Morávia;49.4;17.0;2000;ferro,grao;h
+#SVK AUT
+Alta Hungria;48.7;19.5;2000;ferro,madeira;m
+#HUN AUT
+Buda;47.3;19.2;1800;grao,gado;p
+Transdanúbia;46.9;17.6;1800;grao,gado;p
+Debrecen;47.2;21.4;1700;grao,gado;p
+#AUT AUT
+Viena;48.2;16.0;1350;tecidos,grao;p
+Alta Áustria;48.0;13.8;830;madeira,grao;h
+Estíria;47.0;14.9;1150;ferro,madeira;m
+Tirol;47.2;11.0;560;gado,madeira;m
+#SVN AUT
+Carníola;46.1;14.7;700;madeira,ferro;h
+#HRV AUT
+Croácia;45.6;16.3;1000;madeira,grao;h
+Dalmácia;43.8;16.3;350;especiarias,madeira;m
+#ROU WAL
+Transilvânia;46.5;24.3;2000;ouro,madeira;m;AUT
+Banato;45.7;21.8;1000;grao,ferro;p;AUT
+Valáquia;44.7;25.8;1600;grao,petroleo;p
+Moldávia;46.8;27.1;1100;grao,gado;p;MOL
+Dobruja;44.6;28.6;100;gado,grao;e;OTT
+#SRB SER
+Voivodina;45.4;19.8;900;grao;p;AUT
+Sérvia;44.1;20.7;620;gado,madeira;h
+Niš;43.0;22.0;380;gado,ferro;m;OTT
+#KOS OTT
+Kosovo;42.6;20.9;300;gado,ferro;m
+#MNE MNE
+Montenegro;42.8;19.2;80;gado;m
+#BIH OTT
+Bósnia;44.5;17.8;750;madeira,ferro;m
+Herzegovina;43.3;17.9;250;gado;m
+#MDA RUS
+Bessarábia;47.2;28.6;600;grao,gado;e
+#BGR OTT
+Sófia;42.9;23.6;900;grao,gado;m
+Plovdiv;42.2;25.3;800;grao,especiarias;p
+Varna;43.4;27.0;700;grao;p
+#MKD OTT
+Macedônia;41.6;21.7;500;gado,especiarias;m
+#ALB OTT
+Albânia;41.1;20.0;700;gado;m
+#GRC OTT
+Moreia;37.4;22.2;420;especiarias,gado;m;GRE
+Grécia Central;38.7;22.6;230;gado;m
+Cíclades;37.0;25.4;210;gado;h;GRE
+Tessália;39.5;22.3;300;grao,gado;p
+Epiro;39.6;20.8;300;gado;m
+Salônica;40.8;23.4;700;algodao,especiarias;p
+Creta;35.2;24.8;200;especiarias;m;EGY
+Ilhas do Egeu;39.0;26.2;200;especiarias;h
+Ilhas Jônicas;38.5;20.5;200;especiarias;h;ION
+#TUR OTT
+Constantinopla;41.1;28.7;900;tecidos,grao;p
+Edirne;41.4;26.9;500;grao;p
+Bursa;40.0;29.2;1100;tecidos,ferro;h
+Esmirna;38.3;28.0;1300;algodao,especiarias;h
+Ancara;39.6;32.6;900;gado,grao;e
+Castamônia;41.2;34.0;800;madeira,carvao;m
+Cônia;37.6;32.5;900;grao,gado;e
+Adana;37.3;35.6;500;algodao;p
+Sivas;39.6;36.9;800;grao,ferro;m
+Trebizonda;40.8;39.3;700;madeira,grao;m
+Erzurum;40.1;41.6;600;gado;m
+Diarbaquir;37.8;39.9;700;gado,grao;h
+Van;38.4;43.0;500;gado;m
+#CYP,CYN OTT
+Chipre;35.0;33.2;110;algodao;h
+#SYR OTT
+Alepo;36.1;37.3;650;algodao,grao;e
+Damasco;33.8;36.9;550;grao,especiarias;d
+Deir ez-Zor;35.4;40.3;120;gado,petroleo;d
+#LBN OTT
+Monte Líbano;33.9;35.8;400;especiarias;m
+#ISR,PSX OTT
+Palestina;31.8;35.0;320;grao,especiarias;h
+#JOR OTT
+Transjordânia;31.3;36.6;110;gado;d
+#IRQ IRQ
+Bagdá;33.0;43.5;550;grao,petroleo;d
+Baçorá;30.8;46.5;300;grao,petroleo;a
+Mossul;36.0;43.3;450;grao,petroleo;h
+#KWT KUW
+Kuwait;29.4;47.6;20;petroleo;d
+#SAU NEJ
+Néjede;24.0;45.5;250;gado;d
+Al-Hasa;24.0;50.0;130;petroleo,especiarias;d
+Jabal Shammar;27.8;42.0;150;gado;d;SHM
+Hejaz;23.8;39.4;400;especiarias;d;EGY
+Asir;18.6;42.6;300;cafe,gado;m;ASI
+#YEM YEM
+Saná;15.4;44.0;1600;cafe,grao;m
+Lahej;13.6;45.3;250;cafe;d;LAH
+Hadramaute;16.2;49.6;250;especiarias;d;HAD
+#OMN OMA
+Mascate;22.0;57.3;400;especiarias,gado;d
+#ARE TRU
+Estados da Trégua;24.2;54.9;70;petroleo;d
+#QAT,BHR BHR
+Bahrein;25.6;51.0;50;petroleo;d
+#EGY EGY
+Cairo;29.7;31.2;1000;algodao,grao;p
+Delta do Nilo;30.9;30.7;1700;algodao,grao;p
+Alto Egito;25.9;32.6;1200;grao,acucar;d
+Sinai;29.6;33.8;30;petroleo;d
+Deserto Líbico;26.5;28.0;40;petroleo;d
+#SDN EGY
+Cartum;15.6;32.8;500;gado,algodao;d
+Senar;12.9;34.2;500;algodao,grao;e
+Cordofão;12.9;30.0;500;gado;e
+Dongola;19.2;31.0;200;grao,ouro;d
+Suaquém;20.0;35.8;120;gado;d
+Darfur;13.4;24.8;900;gado,grao;e;DAR
+#SDS UNC
+Nuer e Dinka;8.0;30.2;1100;gado;a
+Shilluk;9.9;32.4;200;gado,grao;a;SHI
+Azande;5.4;28.4;500;grao,madeira;f;AZA
+#LBY TRI
+Trípoli;31.6;13.4;350;grao,gado;d
+Cirenaica;30.5;21.8;130;gado,petroleo;d
+Fezã;26.4;14.2;50;gado;d
+#TUN TUN
+Túnis;35.5;9.6;1100;grao,especiarias;h
+#DZA ALG
+Argel;36.3;3.2;900;grao,gado;h
+Constantina;35.9;6.7;900;grao,ferro;h
+Orã;35.0;-0.5;650;grao,gado;h
+Saara Argelino;29.5;1.8;80;gado,petroleo;d;UNC
+Ahaggar;23.5;5.0;30;gado;d;TUA
+#MAR MAR
+Fez;34.0;-5.0;1700;grao,gado;h
+Marraquexe;31.7;-8.0;1900;grao,especiarias;h
+Tafilalt;31.2;-4.5;400;gado,especiarias;d
+#SAH UNC
+Saara Ocidental;24.3;-13.6;40;gado,salitre;d
+#MRT TRZ
+Trarza;17.6;-14.6;130;especiarias,gado;d
+Adrar;20.8;-10.8;80;gado,ferro;d
+#SEN,GMB KAY
+Jolof e Cayor;14.9;-16.2;420;algodao,gado;e
+São Luís do Senegal;16.1;-16.0;25;especiarias;p;FRA
+Futa Toro;15.6;-13.9;250;grao,gado;e;FTT
+Gâmbia;13.4;-15.6;120;algodao;p;GBR
+#GNB KBU
+Kaabu;12.2;-14.6;200;grao;f
+Bissau;11.8;-15.8;60;especiarias;a;POR
+#GIN FTJ
+Futa Jalom;11.4;-12.5;550;gado,ferro;m
+Rios do Sul;10.0;-13.6;200;grao,ferro;f;UNC
+Alta Guiné;9.4;-9.5;400;ouro,grao;f;UNC
+#SLE GBR
+Serra Leoa;8.4;-11.8;350;madeira,ferro;j
+#LBR LIB
+Libéria;6.4;-9.5;250;borracha,ferro;j
+#CIV UNC
+Baulê;6.8;-5.4;700;cafe,borracha;j
+Kong;9.3;-5.0;450;algodao,ouro;e;KNG
+#GHA GBR
+Costa do Ouro;5.6;-1.0;350;ouro,cafe;j
+Axante;6.8;-1.6;900;ouro,cafe;j;ASA
+Dagomba;9.5;-0.9;500;gado,grao;e;DGB
+#TGO UNC
+Terra Ewe;8.2;1.0;400;cafe,algodao;h
+#BEN DAH
+Daomé;7.3;2.2;550;especiarias,algodao;j
+Borgu;10.6;2.6;250;gado,algodao;e;BGU
+#BFA MOS
+Mossi;12.4;-1.6;1600;gado,algodao;e
+#MLI MAC
+Macina;14.8;-4.2;700;gado,grao;e
+Segu;12.9;-6.4;900;ouro,algodao;e;SEG
+Kaarta;14.4;-9.6;450;ouro,gado;e;SEG
+Azauade;19.5;-0.5;90;gado;d;TUA
+#NER ZIN
+Damagaram;14.0;8.9;500;gado,grao;e
+Aïr;18.5;9.0;60;gado,salitre;d;AIR
+Zarma;13.6;2.6;350;grao,gado;e;UNC
+#NGA SOK
+Sokoto;12.7;5.2;2000;gado,algodao;e
+Kano;11.9;8.5;2600;algodao,tecidos;e
+Nupe;9.6;6.0;1100;algodao,grao;e
+Adamaua;8.9;11.9;800;gado;h
+Borno;12.0;12.6;1300;gado,grao;e;BOR
+Oió;8.0;4.0;2200;algodao,especiarias;f;OYO
+Benim;6.4;5.7;900;especiarias,borracha;j;BNN
+Terra Ibo;5.6;7.4;2600;especiarias,petroleo;j;UNC
+Jukun e Tiv;7.6;9.3;900;grao;f;UNC
+#CMR UNC
+Duala;3.6;11.3;700;borracha,especiarias;j
+Bamum;5.7;10.8;500;cafe,gado;h;BAM
+Mandara;10.8;14.2;400;algodao,gado;m;MDR
+Adamaua Oriental;7.5;13.5;300;gado;h;SOK
+#TCD WAD
+Uadai;13.4;20.8;800;gado,grao;e
+Baguirmi;10.8;17.0;700;algodao,gado;e;BAG
+Kanem;14.3;15.6;180;gado;d;BOR
+Tibesti;19.8;18.0;30;gado;d;UNC
+#CAF UNC
+Banda e Gbaya;6.6;20.6;600;algodao,madeira;f
+#GAB,GNQ,STP UNC
+Terra Fang;-0.4;11.7;350;borracha,madeira;j
+#COG TEK
+Teke;-1.8;15.2;450;borracha,madeira;j
+#COD UNC
+Baixo Congo;-5.2;14.6;500;borracha,especiarias;j;KON
+Yaka;-4.6;18.0;700;borracha,especiarias;j
+Kuba;-4.9;21.3;650;algodao,borracha;f;KUB
+Império Luba;-6.4;24.0;900;ferro,especiarias;f;LUB
+Lunda;-9.2;23.6;500;ferro,grao;e;LUN
+Mongo;0.6;20.6;800;borracha;j
+Orientale;2.0;26.3;1300;borracha,ouro;j
+Catanga;-9.5;27.0;450;ferro,grao;e;KAZ
+Kivu;-1.5;28.5;1200;ouro,cafe;m
+#AGO UNC
+Luanda;-9.2;14.0;350;cafe,especiarias;p;POR
+Benguela;-13.0;13.9;200;gado;d;POR
+Reino do Congo;-6.6;14.8;300;especiarias;f;KON
+Kasanje;-9.4;17.0;350;grao;f;KSJ
+Ovimbundu;-12.4;16.4;900;grao,borracha;h;BAI
+Lunda Oriental;-9.0;20.6;300;ouro,grao;f;LUN
+Ganguela;-13.0;20.6;200;grao;e
+Cunene;-16.2;16.2;200;gado;e
+#ZMB LOZ
+Barotse;-15.3;23.6;350;gado,grao;a
+Bemba;-10.8;31.2;400;grao;f;BEM
+Kazembe;-11.5;28.0;350;ferro;f;KAZ
+Tonga do Zambeze;-15.8;27.8;250;gado;e;UNC
+#MWI UNC
+Maravi;-13.5;34.0;800;grao,especiarias;h
+#ZWE ROZ
+Império Rozvi;-19.6;29.6;600;gado,ouro;e
+Mutapa;-17.0;31.4;300;ouro,grao;h;MUT
+#MOZ POR
+Ilha de Moçambique;-15.0;39.0;500;especiarias,algodao;p
+Quelimane;-17.0;37.0;450;acucar;a
+Tete;-15.4;32.6;250;carvao,ouro;h
+Sofala;-19.2;34.2;350;grao;p
+Gaza;-22.8;33.4;550;gado,grao;e;GAZ
+Niassa;-13.0;36.9;350;algodao;f;UNC
+#MDG,COM MDG
+Imerina;-18.9;47.3;1300;grao,gado;m
+Sacalava;-17.5;45.2;450;gado;e;SAK
+Sul Malgaxe;-23.2;45.4;450;gado;d;UNC
+#MUS GBR
+Maurício;-20.2;57.6;95;acucar;h
+#SYC,IOT GBR
+Seicheles;-4.7;55.5;7;especiarias;h
+#CPV POR
+Cabo Verde;15.1;-23.6;75;gado;d
+#ZAF GBR
+Cabo;-33.0;20.2;75;grao,gado;p
+Fronteira Oriental;-33.0;25.6;55;gado;h
+Xhosa;-31.6;28.7;350;gado,grao;h;XHO
+Zulu;-28.6;30.8;450;gado,carvao;h;ZUL
+Griqualândia;-29.0;21.8;25;gado,ferro;d;GRQ
+Transvaal;-25.0;29.2;350;ouro,carvao;e;NDB
+Orange;-28.5;27.0;100;gado,ouro;e;UNC
+#LSO BSO
+Lesoto;-29.6;28.2;90;gado,grao;m
+#SWZ SWA
+Suazilândia;-26.5;31.5;60;gado;h
+#BWA TSW
+Tsuana;-23.2;26.2;170;gado;e
+Calaári;-22.0;22.0;40;gado;d;UNC
+#NAM UNC
+Herero;-20.6;17.0;120;gado;d
+Nama;-25.8;17.6;40;gado,ouro;d
+#TZA UNC
+Zanzibar e Costa;-7.0;38.6;500;especiarias,algodao;p;OMA
+Nyamwezi;-5.2;33.0;900;grao,especiarias;e;NYA
+Karagwe;-2.4;31.6;600;gado,cafe;h;KRG
+Massai;-3.6;36.0;400;gado;e;MSS
+Terra Hehe;-9.4;35.5;700;grao;h
+#KEN UNC
+Mombaça;-3.2;39.5;250;especiarias;p;MZR
+Kikuyu;-0.4;36.8;1100;cafe,cha;h
+Turkana;2.4;35.8;400;gado;d
+Jubalândia;1.6;40.2;200;gado;d
+#UGA BUG
+Buganda;0.4;32.2;900;cafe,algodao;h
+Bunyoro;1.5;31.2;500;gado,ferro;h;BUN
+Acholi;3.0;33.0;500;gado,algodao;e;UNC
+#RWA RWA
+Ruanda;-2.0;30.0;900;gado,cafe;m
+#BDI BDI
+Burundi;-3.4;29.9;800;gado,cafe;m
+#ETH ETH
+Gondar;12.4;37.6;1500;grao,cafe;m
+Godjam;10.9;37.4;900;grao;m;GOJ
+Tigré;14.0;38.6;900;grao,gado;m;TIG
+Xoa;9.6;39.0;1100;grao,cafe;m;SHW
+Jimma;7.9;36.7;1300;cafe,ouro;h;JIM
+Caffa;6.4;36.4;800;cafe;f;KAF
+Ogaden;7.2;44.2;500;gado;d;UNC
+Harar;9.2;42.1;300;cafe;h;HRR
+#ERI EGY
+Massaua;15.6;38.6;350;gado;d;OTT
+#DJI AFR
+Aussa;11.7;42.6;120;gado;d
+#SOM,SOL MJT
+Majeerteen;9.4;48.6;300;gado,especiarias;d
+Geledi;3.0;44.8;600;gado,grao;e;GEL
+#GEO RUS
+Geórgia;42.0;43.6;750;especiarias,ferro;m
+#ARM RUS
+Erivã;40.3;44.8;170;gado,especiarias;m
+#AZE RUS
+Baku;40.4;48.2;550;petroleo,algodao;h
+#KAZ,KAB KZJ
+Pequena Horda;48.5;56.0;500;gado,petroleo;d
+Média Horda;51.0;69.0;700;gado,carvao;e;KZM
+Grande Horda;45.0;75.5;350;gado,ferro;e;KZG
+#UZB KOK
+Cocande;40.9;70.9;900;algodao,tecidos;p
+Bucara;39.8;65.2;1300;algodao,gado;d;BUK
+Quiva;42.4;60.0;450;algodao;d;KHI
+#KGZ KOK
+Quirguizes;41.5;74.6;350;gado;m
+#TJK BUK
+Hisar;38.5;68.9;450;algodao,gado;m
+Badaquexão;38.3;72.4;60;ouro;m;BDK
+#TKM TKM
+Turcomênia;39.0;59.5;400;gado,petroleo;d
+#IRN PRS
+Teerã;35.5;51.6;900;grao,gado;d
+Tabriz;37.7;46.8;1100;grao,tecidos;m
+Coração;35.2;59.0;800;grao,gado;d
+Fars;29.0;53.3;800;especiarias,gado;m
+Isfahã;32.8;52.4;900;tecidos,grao;d
+Quermã;30.0;57.3;350;tecidos,gado;d
+Cuzistão;31.4;49.2;300;petroleo,grao;p
+Quermanxá;34.6;47.3;700;gado,grao;m
+Mazandarão;36.7;52.2;700;madeira,especiarias;f
+Sistão e Macrão;27.8;60.4;200;gado;d
+#AFG AFG
+Cabul;34.4;69.0;1300;grao,gado;m
+Candaar;31.4;65.8;900;grao,gado;d;KND
+Herate;34.0;62.8;600;grao,gado;h;HER
+Kunduz;36.4;67.6;700;gado,algodao;m;KDZ
+#PAK SIK
+Multan;30.9;72.3;3000;algodao,grao;p
+Peshawar;34.0;71.6;800;grao,gado;m
+Sinde;26.2;68.6;1300;algodao,grao;d;SND
+Calate;28.3;65.6;450;gado,carvao;d;KLT
+#IND EIC
+Lahore e Amritsar;31.0;75.4;2600;grao,algodao;p;SIK
+Caxemira;33.9;75.2;900;tecidos,especiarias;m;SIK
+Ladaque;34.3;77.6;60;gado;m;LDK
+Colinas de Simla;31.6;77.4;700;madeira;m
+Kumaon;30.0;79.3;600;madeira;m
+Délhi;28.8;76.7;3800;grao,algodao;p
+Jaipur;26.8;75.6;2200;grao,gado;e;JAI
+Marwar;26.6;72.4;1800;gado,salitre;d;JOD
+Mewar;24.7;73.8;1200;gado,ferro;h;MEW
+Doab e Agra;27.8;78.8;9500;algodao,acucar;p
+Awadh;26.9;81.0;5500;acucar,grao;p;AWA
+Benares;25.6;83.0;7000;acucar,especiarias;p
+Bihar;25.6;85.6;14000;especiarias,salitre;p
+Jharkhand;23.6;85.4;2800;carvao,ferro;f
+Bengala;23.2;87.9;13500;grao,tecidos;p
+Assam;26.3;92.8;1300;cha,petroleo;j
+Arunachal;28.0;94.5;150;madeira;m;UNC
+Manipur;24.8;93.9;150;cha;h;MNP
+Orissa;20.5;84.5;5000;grao,ferro;f
+Nagpur;20.9;78.9;3000;algodao;h;NAG
+Chhattisgarh;21.3;82.0;1900;grao,ferro;f;NAG
+Gwalior;25.9;78.0;2300;grao;h;GWA
+Indore;22.7;75.6;1800;algodao,especiarias;h;HOL
+Bhopal;23.3;77.5;900;algodao,grao;h;BHO
+Jubbulpore;23.5;80.3;2500;grao,carvao;f
+Bombaim;19.3;73.5;4500;algodao,especiarias;h
+Satara;17.4;74.4;1800;acucar,algodao;h;SAT
+Decão;19.6;75.6;3500;algodao;h
+Baroda;22.4;73.4;2400;algodao;p;BRD
+Kathiawar;21.8;70.9;1800;algodao;p;KTW
+Cutch;23.6;69.9;400;gado;d;KUT
+Hiderabade;17.8;79.0;9500;algodao,grao;h;HYD
+Misore;13.2;76.4;4000;cafe,ouro;h;MYS
+Karnatak;15.9;75.5;3000;algodao;h
+Travancore;9.4;76.7;1200;especiarias;j;TRV
+Malabar;11.3;75.9;1500;especiarias;j
+Madras;12.6;79.5;6500;algodao,grao;p
+Madurai;9.9;78.2;4500;algodao,grao;p
+Circars;15.9;80.3;5500;grao,algodao;p
+Goa;15.3;74.1;300;especiarias;h;POR
+Pondicherry;11.9;79.8;120;tecidos;p;FRA
+Siquim;27.6;88.4;60;cha;m;SKM
+#LKA GBR
+Ceilão;7.6;80.7;900;cafe,especiarias;j
+#MDV MDV
+Maldivas;4.2;73.5;50;especiarias;p
+#BGD EIC
+Bengala Oriental;23.8;90.3;15500;grao,algodao;a
+#NPL NEP
+Catmandu;27.5;85.6;2000;grao,madeira;m
+Jumla;28.8;82.0;900;gado;m
+#BTN BHU
+Butão;27.4;90.4;250;gado;m
+#MMR BUR
+Ava;21.6;95.6;2000;grao,petroleo;p
+Pegu;17.4;95.8;1300;grao,madeira;a
+Estados Shan;21.4;98.3;700;cha,ferro;h
+Kachin;25.6;97.0;250;madeira;m
+Arracão;20.2;93.4;250;grao;j;EIC
+Tenasserim;13.8;98.6;100;madeira,borracha;j;EIC
+#THA SIA
+Banguecoque;14.2;100.6;1700;grao,acucar;p
+Chiang Mai;18.6;99.4;600;madeira,grao;f
+Khorat;15.9;103.2;900;grao,gado;e
+Nakhon;8.4;99.4;350;borracha,ferro;j
+#LAO SIA
+Luang Prabang;20.2;102.4;250;madeira;m;LUA
+Vienciana;17.0;105.0;350;grao;f
+#KHM KHM
+Camboja;12.6;104.9;900;grao,madeira;f
+#VNM VIE
+Tonquim;21.3;105.6;4200;grao,carvao;p
+Thanh Nghe;18.9;105.3;1200;grao;h
+Hue;15.4;108.2;1300;acucar,grao;m
+Cochinchina;10.7;106.5;900;grao,borracha;a
+#MYS MLY
+Kedah e Perak;5.0;101.0;250;ferro,borracha;j
+Pahang;3.9;102.4;150;ouro,borracha;j
+Johor;2.0;103.4;50;especiarias,borracha;j;JOH
+Malaca;2.4;102.1;60;especiarias;j;GBR
+Sarawak;2.6;113.2;200;madeira,petroleo;j;BRN
+Sabá;5.4;117.0;150;madeira,borracha;j;SUL
+#BRN BRN
+Brunei;4.6;114.7;40;petroleo;j
+#SGP GBR
+Singapura;1.35;103.8;16;especiarias;p
+#IDN UNC
+Batávia;-6.7;107.2;2300;cafe,cha;h;NLD
+Semarang;-7.2;110.0;2200;acucar,madeira;h;NLD
+Yogyakarta;-7.9;110.4;600;grao,acucar;m;YOG
+Surabaia;-7.8;112.7;2300;acucar,cafe;h;NLD
+Aceh;4.2;97.0;500;especiarias;j;ACE
+Batak;2.2;99.2;450;borracha;m
+Minangkabau;-0.8;100.6;700;cafe,ouro;m;MIN
+Riau;0.6;101.8;200;especiarias,petroleo;a;RIA
+Palembang;-3.4;104.2;450;especiarias,petroleo;a;NLD
+Pontianak;-0.2;110.9;300;ouro,borracha;j;NLD
+Banjar;-2.6;114.8;350;carvao;j;BJM
+Kutai;1.2;116.4;150;petroleo,madeira;j;KTI
+Bone;-3.8;120.0;900;grao;h;BON
+Menado;0.8;123.4;200;especiarias;j;NLD
+Bali;-8.5;115.6;800;grao,gado;h;BAL
+Sumbawa;-8.7;120.0;600;gado;h
+Kupang;-9.8;124.2;200;madeira;e;NLD
+Molucas;-3.4;128.6;200;especiarias;j;NLD
+Ternate;1.0;127.8;90;especiarias;j;TER
+Nova Guiné Ocidental;-4.2;137.0;500;madeira,ouro;j
+#TLS POR
+Timor Português;-8.8;125.8;200;cafe;h
+#PNG,SLB,VUT,NCL UNC
+Papua;-6.4;144.5;1300;madeira,ouro;j
+Ilhas Salomão;-9.6;160.2;150;madeira;j
+Nova Caledônia do Pacífico;-21.3;165.5;60;ferro;h
+#PHL ESP
+Manila;16.0;121.0;1500;acucar,especiarias;h
+Visayas;11.0;123.5;900;acucar;h
+Maguindanao;7.8;125.0;500;ouro,borracha;j;MAG
+Sulu;5.9;121.0;150;especiarias;j;SUL
+#CHN QNG
+Pequim;39.2;116.2;21000;grao,carvao;p
+Shandong;36.3;118.2;29000;grao,algodao;p
+Shanxi;37.6;112.3;14500;carvao,ferro;m
+Henan;33.9;113.5;23500;grao,algodao;p
+Shaanxi;35.2;109.0;12000;grao,carvao;h
+Gansu;37.0;103.5;15000;gado,grao;d
+Qinghai;35.7;96.0;500;gado;m
+Jiangsu;33.0;119.8;41000;tecidos,grao;p
+Anhui;31.8;117.2;36000;cha,grao;p
+Zhejiang;29.2;120.1;28000;tecidos,cha;h
+Fujian;26.0;118.0;17500;cha,madeira;m
+Jiangxi;27.6;115.7;24000;cha,grao;h
+Hubei;31.0;112.3;31000;grao,algodao;p
+Hunan;27.6;111.8;19500;cha,grao;h
+Cantão;23.4;113.4;23500;tecidos,acucar;h
+Guangxi;23.8;108.8;7500;grao,madeira;h
+Guizhou;26.8;106.9;5400;ferro,madeira;m
+Yunnan;25.0;101.5;6900;ferro,cha;m
+Sichuan;30.6;102.7;36000;grao,tecidos;m
+Mukden;41.3;122.6;2200;grao,ferro;p
+Kirin;43.7;126.3;400;madeira,carvao;f
+Heilongjiang;47.9;127.8;250;madeira,petroleo;f
+Mongólia Interior;43.5;114.5;1500;gado,carvao;e
+Zungária;44.8;86.0;400;gado,petroleo;d
+Casgar;38.8;80.5;700;algodao;d
+Lhasa;31.3;88.5;1300;gado;m;TIB
+#HKG QNG
+Hong Kong;22.35;114.1;15;especiarias;h
+#MAC POR
+Macau;22.2;113.55;35;especiarias;p
+#TWN QNG
+Formosa;23.7;120.9;2000;acucar,cha;h
+#MNG QNG
+Urga;47.5;107.5;350;gado;e
+Uliastai;47.2;94.5;250;gado;m
+#KOR,PRK KOR
+Hanyang;37.3;127.3;3200;grao,ferro;h
+Gyeongsang;35.8;128.7;3300;grao,algodao;h
+Jeolla;35.3;127.0;3100;grao;p
+Pyongyang;39.2;126.2;2600;carvao,ferro;h
+Hamgyong;40.8;128.5;1300;ferro,madeira;m
+#JPN JAP
+Edo;35.9;139.6;5600;grao,tecidos;p
+Quioto;34.7;135.6;5200;tecidos,cha;h
+Nagoya;36.0;137.6;5600;grao,tecidos;m
+Tohoku;39.0;140.6;3600;grao,ferro;h
+Chugoku;34.7;132.9;3300;grao,ferro;h
+Shikoku;33.7;133.5;1900;acucar,madeira;m
+Hizen;32.9;130.8;3400;carvao,cha;h
+Satsuma;31.7;130.7;900;acucar,especiarias;h
+Ezo;43.4;142.6;70;peles,carvao;f;AIN
+Ryukyu;26.5;128.0;150;acucar;h;RYU
+#AUS UNC
+Nova Gales do Sul;-32.2;147.0;60;gado,carvao;e;GBR
+Queensland;-22.5;144.5;120;gado,ferro;e
+Terra Kulin;-37.0;144.5;60;gado,ouro;p
+Terra de Van Diemen;-42.0;146.6;20;gado,madeira;f;GBR
+Terra Kaurna;-30.0;135.5;50;grao,ferro;d
+Terra Yolngu;-19.5;133.5;70;gado;d
+Terra Noongar;-30.5;119.5;50;ouro,grao;d
+Kimberley;-20.0;123.0;40;ferro,gado;d
+#NZL MAO
+Te Ika-a-Māui;-38.6;176.0;90;madeira,gado;f
+Te Waipounamu;-43.8;170.6;10;gado,ouro;m
+#FJI FIJ
+Fiji;-17.8;178.0;150;acucar;j
+#TON,WLF,NIU TON
+Tonga;-21.1;-175.2;30;especiarias;j
+#WSM,ASM SAM
+Samoa;-13.6;-172.4;45;especiarias;j
+#PYF,COK,PCN TAH
+Taiti;-17.6;-149.4;30;especiarias;j
+#GUM,MNP,PLW,FSM,MHL ESP
+Marianas;13.5;144.8;15;especiarias;j
+#MLT GBR
+Malta;35.9;14.4;115;algodao;h
+#ITA,SMR,VAT PAP
+Piemonte;45.0;7.9;2700;tecidos,grao;h;SAR
+Ligúria;44.3;8.8;650;especiarias,ferro;h;SAR
+Sardenha;40.1;9.0;480;gado,carvao;h;SAR
+Lombardia;45.5;9.7;2350;tecidos,grao;p;AUT
+Vêneto;45.7;12.2;2050;grao,tecidos;p;AUT
+Trento;46.4;11.2;300;madeira;m;AUT
+Parma;44.8;9.9;440;gado,grao;p;PMA
+Módena;44.6;10.7;380;grao;p;MOD
+Toscana;43.4;11.2;1260;ferro,especiarias;h;TUS
+Lucca;43.95;10.4;145;especiarias;h;LUC
+Bolonha;44.3;11.9;900;grao,tecidos;p
+Úmbria e Marcas;43.1;13.0;1000;grao,gado;h
+Roma;41.9;12.6;650;grao,gado;p
+Nápoles;40.8;14.7;2700;grao,especiarias;h;TSI
+Abruzos;42.0;14.0;900;gado;m;TSI
+Apúlia;41.0;16.4;1100;grao,especiarias;p;TSI
+Calábria;39.2;16.4;1050;madeira,especiarias;m;TSI
+Sicília;37.6;14.2;1850;grao,salitre;h;TSI
